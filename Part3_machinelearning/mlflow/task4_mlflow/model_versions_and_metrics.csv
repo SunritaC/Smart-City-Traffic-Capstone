@@ -1,0 +1,5 @@
+task,model,experiment_id,run_id,registered_name,version,model_id,portable_model_path,MAE,R_squared,accuracy,precision,recall,F1,ROC_AUC,average_precision,TN,FP,FN,TP
+regression,Linear regression,1,024ee31f450d4d88a8771c543436da3d,i94-volume-regressor,1,m-11be2fa235354b77be0c5085ffdb7198,models/linear_regression,827.4181995586097,0.7151345430305235,,,,,,,,,,
+regression,Gradient boosting,1,44d4fab90cb543a49ff22d977599c8f4,i94-volume-regressor,2,m-d1212f9056b940e2be583d2545c971e7,models/gradient_boosting,229.36588697561237,0.963514323352407,,,,,,,,,,
+classification,Logistic regression,1,a2913597474a4f6099aef7e21c1bceb8,i94-risk-proxy-classifier,1,m-13c81526341d49bbb6320d6d6d8f46c4,models/logistic_regression,,,0.9606612582274606,0.7032181168057211,0.9866220735785953,0.8211551844119693,0.9939540112647325,0.9246674349413869,5686.0,249.0,8.0,590.0
+classification,Random forest,1,3c40a78fb89b42ee984cc2d7558553f5,i94-risk-proxy-classifier,2,m-dd40fefbe20d4d6c82d2c735a3a69083,models/random_forest,,,0.9860707178937701,0.8744460856720827,0.9899665551839465,0.9286274509803921,0.9960457915038334,0.919254435133321,5850.0,85.0,6.0,592.0

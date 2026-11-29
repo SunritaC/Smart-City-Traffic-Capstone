@@ -1,0 +1,8 @@
+2026-11-29 04:24:38,568 | INFO | __main__ | Loaded 40575 rows and 37 columns from Metro_Interstate_Clean.csv
+2026-11-29 04:24:38,570 | INFO | __main__ | Observed hours through 2017: 34042; 2018: 6533
+2026-11-29 04:24:40,365 | INFO | __main__ | Built the proxy; training quartiles 1241.00, 3408.50, 4952.00
+2026-11-29 04:25:13,181 | INFO | __main__ | MLflow 3.18.0 | experiment 1 | backend /content/part3_task4_mlflow_g5k29kxv/mlflow.db
+2026-11-29 04:25:22,055 | INFO | __main__ | Verified model reload for Linear regression v1
+2026-11-29 04:25:25,055 | INFO | __main__ | Verified model reload for Gradient boosting v2
+2026-11-29 04:25:26,725 | INFO | __main__ | Verified model reload for Logistic regression v1
+2026-11-29 04:25:33,245 | INFO | __main__ | Verified model reload for Random forest v2

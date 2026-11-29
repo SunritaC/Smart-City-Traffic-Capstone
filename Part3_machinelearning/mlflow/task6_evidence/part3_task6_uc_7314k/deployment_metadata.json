@@ -1,0 +1,54 @@
+{
+  "algorithm": "Gradient boosting",
+  "registered_name": "i94-volume-regressor",
+  "version": "2",
+  "training_run_id": "5ae076c6af764100b21745ee7e77de9a",
+  "feature_contract": {
+    "features": [
+      "hour_sin",
+      "hour_cos",
+      "day_of_week_sin",
+      "day_of_week_cos",
+      "is_weekend",
+      "is_holiday",
+      "temp_c",
+      "rain_1h",
+      "snow_1h",
+      "clouds_all",
+      "weather_Clear",
+      "weather_Clouds",
+      "weather_Drizzle",
+      "weather_Fog",
+      "weather_Haze",
+      "weather_Mist",
+      "weather_Rain",
+      "weather_Smoke",
+      "weather_Snow",
+      "weather_Squall",
+      "weather_Thunderstorm"
+    ],
+    "train_start": "2012-10-02 09:00:00",
+    "train_end": "2017-12-31 23:00:00",
+    "test_start": "2018-01-01 00:00:00",
+    "test_end": "2018-09-30 23:00:00",
+    "train_hours": 34042,
+    "test_hours": 6533,
+    "train_cutoffs": [
+      1241.0,
+      3408.5,
+      4952.0
+    ],
+    "risky_weather": [
+      "Fog",
+      "Haze",
+      "Mist",
+      "Smoke",
+      "Snow",
+      "Squall",
+      "Thunderstorm"
+    ],
+    "source_sha256": "0cb2c38494e2e0cbd87e977879b16e6f995340740e065c3cafd882b3ba0dd116",
+    "proxy": "High or Severe congestion and severe or low visibility weather",
+    "input_note": "Weather describes the target hour. Forecasting requires weather available at prediction time."
+  }
+}

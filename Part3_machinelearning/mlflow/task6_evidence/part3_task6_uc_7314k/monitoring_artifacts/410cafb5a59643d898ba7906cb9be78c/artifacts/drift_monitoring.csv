@@ -1,0 +1,4 @@
+batch,hours,hour,weather_main,temperature_band,status,meaning,drivers
+Training-period control,6533,0.003025790054950383,0.001444098557189092,0.0005709126642610503,PASS,Normal,
+Actual 2018 holdout,6533,0.00028965929983123075,0.03890250352023577,0.10462786919106751,PASS,Normal,
+Simulated morning-only 2018 batch,1087,5.220784611014658,0.21870936958811601,0.1379120308817022,ALERT,Requires investigation,hour
