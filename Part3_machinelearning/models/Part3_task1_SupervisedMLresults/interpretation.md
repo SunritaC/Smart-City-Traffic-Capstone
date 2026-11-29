@@ -1,0 +1,5 @@
+**Volume prediction.** Gradient boosting had the lowest test MAE, 229.37 vehicles per hour, with R² = 0.9635.
+
+**Proxy classification.** I use F1 to compare precision and recall together at the fixed 0.50 threshold. Random forest had the highest F1 (0.9286). Random forest produced 85 false positives and 6 missed positives, compared with 249 false positives and 8 missed positives for logistic regression. Precision and recall were 87.44% and 99.00% for random forest and 70.32% and 98.66% for logistic regression.
+
+**Across thresholds.** Logistic regression had the highest average precision (0.9247). Average precision summarises the precision–recall curve. Predicting 0 for every test hour would give 90.85% accuracy and 0% recall. Use an earlier chronological validation period to tune a model or threshold. These scores evaluate the proxy rule, which is based on congestion and weather.

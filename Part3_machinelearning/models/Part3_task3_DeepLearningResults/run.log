@@ -1,0 +1,22 @@
+2026-11-29 04:01:28,455 | INFO | __main__ | Loaded 40575 rows and 37 columns from Metro_Interstate_Clean.csv
+2026-11-29 04:01:28,457 | INFO | __main__ | Observed hours through 2017: 34042; 2018: 6533
+2026-11-29 04:01:28,534 | INFO | __main__ | Excluded 11680 candidate windows because they crossed at least one missing hour.
+2026-11-29 04:01:45,462 | INFO | __main__ | Epoch 1 | validation MSE 0.11021
+2026-11-29 04:01:47,026 | INFO | __main__ | Epoch 2 | validation MSE 0.06741
+2026-11-29 04:01:48,521 | INFO | __main__ | Epoch 3 | validation MSE 0.05001
+2026-11-29 04:01:50,057 | INFO | __main__ | Epoch 4 | validation MSE 0.04707
+2026-11-29 04:01:51,629 | INFO | __main__ | Epoch 5 | validation MSE 0.03989
+2026-11-29 04:01:53,254 | INFO | __main__ | Epoch 6 | validation MSE 0.03495
+2026-11-29 04:01:54,729 | INFO | __main__ | Epoch 7 | validation MSE 0.03287
+2026-11-29 04:01:58,211 | INFO | __main__ | Epoch 8 | validation MSE 0.03104
+2026-11-29 04:02:00,488 | INFO | __main__ | Epoch 9 | validation MSE 0.03117
+2026-11-29 04:02:02,093 | INFO | __main__ | Epoch 10 | validation MSE 0.03180
+2026-11-29 04:02:03,670 | INFO | __main__ | Epoch 11 | validation MSE 0.02905
+2026-11-29 04:02:05,282 | INFO | __main__ | Epoch 12 | validation MSE 0.02793
+2026-11-29 04:02:06,925 | INFO | __main__ | Epoch 13 | validation MSE 0.02785
+2026-11-29 04:02:08,524 | INFO | __main__ | Epoch 14 | validation MSE 0.02697
+2026-11-29 04:02:12,139 | INFO | __main__ | Epoch 15 | validation MSE 0.02809
+2026-11-29 04:02:14,246 | INFO | __main__ | Epoch 16 | validation MSE 0.02574
+2026-11-29 04:02:15,832 | INFO | __main__ | Epoch 17 | validation MSE 0.03076
+2026-11-29 04:02:17,312 | INFO | __main__ | Epoch 18 | validation MSE 0.02628
+2026-11-29 04:02:19,289 | INFO | __main__ | Exact grouped SHAP additivity verified for 24 test forecasts

@@ -1,0 +1,10 @@
+- When the time block was overnight and it was a weekend and the retained weather was clouds, 90.8% of hours fell in the low traffic band. That is 3.64 times the overall rate for this band (680 matching outcomes).
+- When the time block was overnight and it was a weekend, 89.6% of hours fell in the low traffic band. That is 3.59 times the overall rate for this band (2,609 matching outcomes).
+- When the time block was morning and it was a weekday and the retained weather was mist, 89.1% of hours fell in the severe traffic band. That is 3.57 times the overall rate for this band (394 matching outcomes).
+- When the time block was overnight and it was a weekend and the retained weather was clear, 88.0% of hours fell in the low traffic band. That is 3.53 times the overall rate for this band (1,078 matching outcomes).
+- When the time block was overnight and the retained weather was snow, 87.2% of hours fell in the low traffic band. That is 3.50 times the overall rate for this band (633 matching outcomes).
+- When the time block was overnight and it was a weekend and the retained weather was rain, 87.1% of hours fell in the low traffic band. That is 3.50 times the overall rate for this band (243 matching outcomes).
+- When the time block was morning and it was a weekday and the retained weather was rain, 86.5% of hours fell in the severe traffic band. That is 3.46 times the overall rate for this band (479 matching outcomes).
+- When the time block was afternoon and it was a weekend and the retained weather was clouds, 87.0% of hours fell in the high traffic band. That is 3.45 times the overall rate for this band (773 matching outcomes).
+- When the time block was overnight and the retained weather was clouds, 85.9% of hours fell in the low traffic band. That is 3.45 times the overall rate for this band (2,386 matching outcomes).
+- When the time block was overnight and the retained weather was clear, 85.7% of hours fell in the low traffic band. That is 3.44 times the overall rate for this band (3,371 matching outcomes).

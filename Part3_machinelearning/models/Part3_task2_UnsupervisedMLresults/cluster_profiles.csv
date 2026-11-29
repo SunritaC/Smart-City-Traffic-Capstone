@@ -1,0 +1,7 @@
+cluster,hours,average_volume,typical_time,typical_weather,mean_severity,weekend_fraction,volume_band_of_mean,name
+0,6877,2553.8622946052055,evening,Clouds,1.626726770394067,0.29954922204449613,Medium,evening · medium volume · clouds
+1,7826,5125.701635573729,afternoon,Clouds,1.7372859698441094,0.2823920265780731,Severe,afternoon · severe volume · clouds
+2,8292,4812.077303424988,morning,Clouds,1.829232995658466,0.23263386396526772,High,morning · high volume · clouds
+3,4666,4810.364337762538,midday,Rain,8.544363480497214,0.22610372910415774,High,midday · high volume · rain
+4,4465,1393.2477043673011,overnight,Rain,8.448600223964165,0.31556550951847706,Medium,overnight · medium volume · rain
+5,8449,861.5835010060363,overnight,Clear,1.6454018227009113,0.3471416735708368,Low,overnight · low volume · clear
