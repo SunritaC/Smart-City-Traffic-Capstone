@@ -8,7 +8,7 @@ This capstone examines how historical traffic observations from the I-94 corrido
 |---|---|---|
 | **1. Traffic data analytics** | Used SQLite, descriptive statistics, correlation and probability to investigate traffic patterns. Built an interactive Power BI dashboard to present the findings. | [Part 1 README](Part1_data_analytics/README.md) · [Insights report](Part1_data_analytics/insight_report/Part1_Insights_Report.pdf) · [Power BI dashboard](Part1_data_analytics/powerbi/PowerBI.pbix) |
 | **2. Python pipeline and mini-application** | Validated and cleaned the source data, engineered time and weather features, created figures, and built a command-line tool for traffic queries and travel suggestions. | [Part 2 README](Part2_python/README.md) · [Methodology and findings](Part2_python/Part2_Methodology_and_Findings.pdf) · [Notebook](Part2_python/Part2_Metro_Interstate.ipynb) |
-| **3. Machine learning and deployment simulation** | Compared supervised models, identified recurring patterns, explained LSTM forecasts, built a departure-time recommender, and simulated deployment and monitoring. | [Part 3 README](Part3_machine_learning/README.md) · [Notebooks](Part3_machine_learning/notebooks/) · [Responsible and sustainable AI report](Part3_machine_learning/Task_7_Responsible_and_Sustainable_AI.pdf) |
+| **3. Machine learning and deployment simulation** | Compared supervised models, identified recurring patterns, explained LSTM forecasts, built a departure-time recommender, and simulated deployment and monitoring. | [Part 3 README](Part3_machinelearning/README.md) · [Notebooks](Part3_machinelearning/notebooks/) · [Responsible and sustainable AI report](Part3_machinelearning/Task_7_Responsible_and_Sustainable_AI.pdf) |
 
 ## Analytical workflow and integration
 
@@ -18,7 +18,7 @@ This capstone examines how historical traffic observations from the I-94 corrido
 
 **Part 3 evaluates models and applies them to mobility decisions.** Supervised learning estimates hourly traffic volume and predicts a congestion-and-weather proxy. Clustering and association rules describe recurring traffic conditions. An LSTM provides a separate one-hour-ahead forecast, with grouped SHAP used to explain sampled predictions. The recommender extends the Part 2 command by ranking departure windows using model estimates and evaluating those choices against observed traffic in 2018.
 
-**The deployment simulation connects model training to monitoring.** MLflow records the training runs, evaluation metrics and model versions. The simulation loads a specific gradient boosting version, tests it through a local FastAPI application, and evaluates feature drift and monthly prediction error. The associated report discusses coverage, proxy-label risks, oversight and computing trade-offs. [Deployment and monitoring evidence](Part3_machine_learning/deployments/evidence/task6_results_summary.md)
+**The deployment simulation connects model training to monitoring.** MLflow records the training runs, evaluation metrics and model versions. The simulation loads a specific gradient boosting version, tests it through a local FastAPI application, and evaluates feature drift and monthly prediction error. The associated report discusses coverage, proxy-label risks, oversight and computing trade-offs. [Deployment and monitoring evidence](Part3_machinelearning/deployments/evidence/task6_results_summary.md)
 
 ## How to review or reproduce the work
 
