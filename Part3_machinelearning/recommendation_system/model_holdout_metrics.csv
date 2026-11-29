@@ -1,0 +1,2 @@
+fit_hours,reference_hours,holdout_hours,holdout_MAE,holdout_R_squared
+25329,8713,6533,240.52528823697742,0.9601187243248646

@@ -1,0 +1,9 @@
+2026-11-29 07:37:03,761 | INFO | __main__ | Using Metro_Interstate_Clean.csv and part3_task4_mlflow_5dj4ib04.zip
+2026-11-29 07:37:31,053 | INFO | __main__ | Confirmed the lineage of i94-volume-regressor v2
+2026-11-29 07:37:33,557 | INFO | __main__ | Passed API health, prediction, parity and invalid-input checks
+2026-11-29 07:37:33,664 | INFO | __main__ | Training-period control: PASS — Normal | drivers: none
+2026-11-29 07:37:33,677 | INFO | __main__ | Actual 2018 holdout: PASS — Normal | drivers: none
+2026-11-29 07:37:33,692 | WARNING | __main__ | Simulated morning-only 2018 batch: ALERT — Requires investigation | drivers: hour
+2026-11-29 07:37:34,491 | WARNING | __main__ | Monthly error alert for 2018-01 | MAE 311.64 > 286.71
+2026-11-29 07:37:34,493 | WARNING | __main__ | Monthly error alert for 2018-04 | MAE 318.34 > 286.71
+2026-11-29 07:37:34,497 | INFO | __main__ | Saved prediction error results for 9 holdout months

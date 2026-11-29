@@ -1,0 +1,8 @@
+2026-11-29 05:03:27,814 | INFO | __main__ | Loaded 40575 hourly records and 37 columns
+2026-11-29 05:03:29,001 | INFO | __main__ | Fitted through 2016; prepared 8713 reference predictions from 2017
+2026-11-29 05:03:29,068 | INFO | __main__ | Recommendation | day=weekend window=15–23 weather=all eligible=8
+2026-11-29 05:03:29,145 | INFO | __main__ | Recommendation | day=weekday window=7–19 weather=all eligible=12
+2026-11-29 05:03:29,181 | INFO | __main__ | Recommendation | day=weekend window=7–19 weather=all eligible=12
+2026-11-29 05:03:29,210 | INFO | __main__ | Recommendation | day=weekday window=7–19 weather=Clear eligible=12
+2026-11-29 05:03:29,251 | INFO | __main__ | Recommendation | day=weekday window=7–19 weather=Rain eligible=12
+2026-11-29 05:03:29,307 | INFO | __main__ | Saved 4 scenario checks

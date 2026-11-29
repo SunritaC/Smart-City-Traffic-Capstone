@@ -1,0 +1,5 @@
+day_type,weather,recommended_hour,part2_hour,windows_compared_2018,best_2018_hour,chosen_2018_observations,chosen_2018_mean,best_2018_mean,gap_vehicles,status
+weekday,All,10,10,12,10,195,4416.594871794872,4416.594871794872,0.0,Compared
+weekend,All,7,7,12,7,77,1634.8831168831168,1634.8831168831168,0.0,Compared
+weekday,Clear,10,10,12,10,68,4420.117647058823,4420.117647058823,0.0,Compared
+weekday,Rain,18,10,12,18,20,4434.7,4434.7,0.0,Compared

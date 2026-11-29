@@ -1,0 +1,18 @@
+{
+  "request": {
+    "timestamp": "2018-01-01T16:00:00",
+    "temp_c": -17.359999999999985,
+    "rain_1h": 0.0,
+    "snow_1h": 0.0,
+    "clouds_all": 5.0,
+    "weather_main": "Clear",
+    "is_holiday": true
+  },
+  "prediction": {
+    "predicted_vehicles_per_hour": 3620.91,
+    "model": "i94-volume-regressor",
+    "model_version": "2",
+    "training_run_id": "5ae076c6af764100b21745ee7e77de9a"
+  },
+  "invalid_request_status": 422
+}
